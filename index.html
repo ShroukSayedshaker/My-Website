@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Shrouk Sayed</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f8f9fb;
+      color: #222;
+    }
+
+    header {
+      background-color: #1e1e2f;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #6c63ff;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      padding: 100px 20px 60px;
+      background: linear-gradient(135deg, #6c63ff, #8b81ff);
+      color: white;
+      flex-wrap: wrap;
+    }
+
+    .profile-pic {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 5px solid white;
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+      flex-shrink: 0;
+    }
+
+    .profile-pic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 15%; 
+      display: block;
+    }
+
+    .hero-text {
+      max-width: 500px;
+      text-align: center;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero-text h3 {
+      font-size: 2.0rem;
+      font-weight: 400;
+      color: #eee;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 1.3rem;
+      line-height: 1.6;
+      color: #f5f5f5;
+      margin-bottom: 30px;
+    }
+
+    .hero-text button {
+      background-color: white;
+      color: #6c63ff;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .hero-text button:hover {
+      background-color: #f0f0f0;
+      transform: scale(1.05);
+    }
+
+    .about {
+      text-align: center;
+      padding: 80px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .about h2 {
+      font-size: 2rem;
+      color: #6c63ff;
+      margin-bottom: 15px;
+    }
+
+    .about p {
+      color: #555;
+      font-size: 1.2rem;
+      line-height: 1.8;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #1e1e2f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+   <nav>
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">Contact</a>
+</nav>
+  </header>
+
+  <section class="hero">
+    <div class="profile-pic">
+      <img src="me.jpeg" alt="Shrouk Sayed">
+    </div>
+
+    <div class="hero-text">
+      <h1>Hi, I'm Shrouk Sayed</h1>
+      <h3>Front-End Developer & Designer</h3>
+      <p>
+        I create modern, responsive, and elegant websites with clean code and creative design.
+        I love bringing ideas to life on the web and crafting digital experiences that stand out.
+      </p>
+<a href="contact.html">
+  <button>Contact Me</button>
+</a>    </div>
+  </section>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate web developer who enjoys turning ideas into interactive designs.
+      I focus on clean, functional, and user-centered web experiences using the latest front-end technologies.
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Shrouk Sayed — All Rights Reserved
+  </footer>
+</body>
+</html>
